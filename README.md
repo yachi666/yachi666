@@ -1,87 +1,23 @@
-<div align="center">
+<img src="./assets/sunrise.jpg" alt="橘色朝阳从青绿山峦间升起，河流穿过山谷" width="900">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,52:155e75,100:f59e0b&text=Yachi%20%F0%9F%8C%BF&fontColor=ffffff&fontSize=46&fontAlign=50&fontAlignY=36&desc=Practical%20software,%20calm%20interfaces,%20maintainable%20systems.&descAlign=50&descAlignY=62&descSize=16" alt="Yachi profile header" />
+<h1 align="center">九颗牙齿晒太阳</h1>
 
-<a href="https://github.com/yachi666?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore-Repositories-0f172a?style=flat-square&logo=github&logoColor=white" alt="Explore repositories" />
-</a>
-<a href="https://github.com/yachi666?tab=overview">
-  <img src="https://img.shields.io/badge/View-Activity-155e75?style=flat-square&logo=github&logoColor=white" alt="View GitHub activity" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=yachi666&style=flat-square&color=f59e0b" alt="Profile views" />
-
-</div>
-
-## Hi, I'm Yachi
-
-I build small, useful software with clear domain boundaries, readable interfaces, and enough polish to make everyday workflows feel lighter.
-
-Right now my work sits at the intersection of product engineering, support operations, reusable engineering workflows, and iOS tooling experiments.
-
-## At A Glance
-
-| Focus | What I care about |
-| --- | --- |
-| Product UI | Calm, scannable interfaces that help people finish real workflows |
-| Backend systems | Java services with explicit domain behavior and maintainable boundaries |
-| Engineering practice | Reusable prompts, specs, and automation that make repeated work easier |
-| Prototypes | Small iOS, web, and game experiments for testing ideas quickly |
-
-## Representative Work
-
-| Project | Why it matters | Stack |
-| --- | --- | --- |
-| [support-platform](https://github.com/yachi666/support-platform) | Workspace that ties support roster products and docs together | Workspace, docs |
-| [support-roster-ui](https://github.com/yachi666/support-roster-ui) | Roster planning and operations screens with a workflow-first UI | TypeScript, React |
-| [support-roster-server](https://github.com/yachi666/support-roster-server) | Domain service for roster behavior, shift planning, and operations rules | Java, Spring |
-| [clock-in](https://github.com/yachi666/clock-in) | Lightweight time and attendance utility with practical documentation | App tooling |
-| [aws-lightsail-wireguard-vpn](https://github.com/yachi666/aws-lightsail-wireguard-vpn) | Clear deployment notes for a personal VPN setup on Lightsail | AWS, WireGuard |
-| [reusable-prompts](https://github.com/yachi666/reusable-prompts) | Prompt and specification templates for repeatable engineering work | Markdown |
-| [fake-location-ios](https://github.com/yachi666/fake-location-ios) | iOS location tooling notes and implementation references | iOS |
-| [game-demo](https://github.com/yachi666/game-demo) | Interactive gameplay prototype experiments | Web, game logic |
-
-## Toolbox
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=60a5fa" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=67e8f9" alt="React" />
-  <img src="https://img.shields.io/badge/Java-0f172a?style=flat-square&logo=openjdk&logoColor=fbbf24" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring-0f172a?style=flat-square&logo=spring&logoColor=86efac" alt="Spring" />
-  <img src="https://img.shields.io/badge/iOS-0f172a?style=flat-square&logo=apple&logoColor=f8fafc" alt="iOS" />
-  <img src="https://img.shields.io/badge/AWS-0f172a?style=flat-square&logo=amazonwebservices&logoColor=f59e0b" alt="AWS" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-0f172a?style=flat-square&logo=githubactions&logoColor=93c5fd" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Markdown-0f172a?style=flat-square&logo=markdown&logoColor=f8fafc" alt="Markdown" />
+<p align="center">
+  我是 Yachi，喜欢做实用的软件，把日常工作里的复杂流程做得简单一点。
 </p>
 
-## How I Like To Build
+## 代表项目
 
-- Start from the user workflow, then shape the data model and interface around it.
-- Prefer explicit boundaries, boring automation, and documentation that survives the next handoff.
-- Keep prototypes small enough to learn from, but polished enough to reveal the real product questions.
-- Make the happy path obvious and the edge cases visible.
+### [SketchTest](https://github.com/yachi666/sketch-test)
 
-## GitHub Snapshot
+自托管的 REST API 测试平台。从接口描述生成可审阅的测试草稿，让测试可复现、结果可追溯。<br><sub>TypeScript · Node.js</sub>
 
-<div align="center">
+### [Support Platform](https://github.com/yachi666/support-platform)
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yachi666&show_icons=true&hide_border=true&count_private=true&rank_icon=github&bg_color=ffffff&title_color=0f172a&text_color=334155&icon_color=155e75" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yachi666&layout=compact&hide_border=true&langs_count=8&bg_color=ffffff&title_color=0f172a&text_color=334155" alt="Top languages" />
+团队值班管理工作台，支持跨时区查看值班表、管理联系人和校验排班。<br><sub>Vue · Spring Boot</sub>
 
-</div>
+### [Presence](https://github.com/yachi666/clock-in)
 
-## Recent Commits
+一款本地优先的 iOS 考勤工具，自动记录进出办公室的时间，按月查看出勤。<br><sub>SwiftUI · SwiftData</sub>
 
-<!--START_SECTION:recent-updates-->
-- ✨ **2026-12-01** · [yachi666](https://github.com/yachi666/yachi666) — [chore: update recent commits](https://github.com/yachi666/yachi666/commit/0b22de722378cefcda2aeebaba0c6b6837f50fb9)
-- ✨ **2026-10-10** · [sketch-test](https://github.com/yachi666/sketch-test) — [docs: correct README license to MIT (#27)](https://github.com/yachi666/sketch-test/commit/b765ff81a8f2004f23ee1a97e5f6630c5451eeba)
-- ✨ **2026-07-06** · [support-platform](https://github.com/yachi666/support-platform) — [chore: update server submodule pointer](https://github.com/yachi666/support-platform/commit/0084563ba96f44b048c73ac5f02cddcd54886f97)
-- ✨ **2026-07-06** · [support-roster-server](https://github.com/yachi666/support-roster-server) — [fix(test): stabilize Maven Surefire execution](https://github.com/yachi666/support-roster-server/commit/f316473c15d8564fb61eb5fdb4eb8a5c06be4939)
-- ✨ **2026-07-01** · [support-roster-ui](https://github.com/yachi666/support-roster-ui) — [feat(auth): update login page for self-registration flow](https://github.com/yachi666/support-roster-ui/commit/9726f0fe9e683940e18b2f10047a2290360035bb)
-- ✨ **2026-06-09** · [messaging-testing-assistant](https://github.com/yachi666/messaging-testing-assistant) — [feat(api): connect UI actions to backend endpoints](https://github.com/yachi666/messaging-testing-assistant/commit/f9e0ee2867f6aead015275719bb5fb79477744d1)
-<!--END_SECTION:recent-updates-->
-
-<div align="center">
-
-<sub>Thanks for stopping by. Good software should feel quiet, useful, and alive.</sub>
-
-</div>
+[浏览全部仓库 →](https://github.com/yachi666?tab=repositories)
